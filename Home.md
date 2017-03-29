@@ -6,7 +6,7 @@
 
 <html>
   <head>
-    {% seo %}
+      <meta name='keywords' content='asp.net core, RC1, RC2, C#, c-sharp, entity framework core, .net core, dot net core, grunt'>
   </head>
 </html>
 
