@@ -6,7 +6,7 @@
 
 <html>
   <head>
-      <meta name='keywords' content='asp.net core, RC1, RC2, C#, c-sharp, entity framework core, .net core, dot net core, grunt'>
+      <meta name='keywords' content='asp.net core, RC1, RC2, C#, c-sharp, entity framework core, .net core, dot net core, grunt, Migrate ASP.NET Core RC1 Project to RC2, migrate, bower, angular, angularjs, asp.net web api, web api, repository pattern, facade patern, asp.net mvc, asp.net, angular, entity framework'>
   </head>
 </html>
 
